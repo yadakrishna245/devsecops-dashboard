@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Docker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* Title */
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Layout */
+.card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 15px;
+}
+
+/* Command card */
+.command {
+    background: linear-gradient(145deg, #111827, #020617);
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #38bdf8;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+
+.command:hover {
+    transform: translateY(-5px);
+    background: #1e293b;
+}
+
+.code {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #22d3ee;
+    font-family: monospace;
+}
+
+.command p {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #cbd5f5;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>🚀 DevSecOps</h2>
+    <a href="index.html">🏠 Home</a>
+    <a href="linux.html">🐧 Linux</a>
+    <a href="docker.html">🐳 Docker</a>
+    <a href="kubernetes.html">☸️ Kubernetes</a>
+    <a href="terraform.html">🌍 Terraform</a>
+    <a href="networking.html">🌐 Networking</a>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+<h1>🐳 Docker Commands</h1>
+
+<div class="card">
+
+<div class="command">
+<span class="code">docker build -t app .</span>
+<p>Build Docker image from Dockerfile</p>
+</div>
+
+<div class="command">
+<span class="code">docker run -d -p 80:80 app</span>
+<p>Run container in background and expose port</p>
+</div>
+
+<div class="command">
+<span class="code">docker ps</span>
+<p>List running containers</p>
+</div>
+
+<div class="command">
+<span class="code">docker images</span>
+<p>List all available images</p>
+</div>
+
+<div class="command">
+<span class="code">docker stop container</span>
+<p>Stop running container safely</p>
+</div>
+
+<div class="command">
+<span class="code">docker rm container</span>
+<p>Remove stopped container</p>
+</div>
+
+<div class="command">
+<span class="code">docker logs container</span>
+<p>View container logs for debugging</p>
+</div>
+
+<div class="command">
+<span class="code">docker exec -it container bash</span>
+<p>Access container shell for troubleshooting</p>
+</div>
+
+</div>
+
+<div class="footer">
+✨ Developed by Krishna Yada
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

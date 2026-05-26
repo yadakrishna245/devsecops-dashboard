@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Terraform</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* Title */
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Grid layout */
+.card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 15px;
+}
+
+/* Command cards */
+.command {
+    background: linear-gradient(145deg, #111827, #020617);
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #38bdf8;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    transition: 0.3s;
+}
+
+.command:hover {
+    transform: translateY(-5px);
+    background: #1e293b;
+}
+
+/* Code text */
+.code {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #22d3ee;
+}
+
+/* Description */
+.command p {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #cbd5f5;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>🚀 DevSecOps</h2>
+    <a href="index.html">🏠 Home</a>
+    <a href="linux.html">🐧 Linux</a>
+    <a href="docker.html">🐳 Docker</a>
+    <a href="kubernetes.html">☸️ Kubernetes</a>
+    <a href="terraform.html">🌍 Terraform</a>
+    <a href="networking.html">🌐 Networking</a>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+<h1>🌍 Terraform Commands</h1>
+
+<div class="card">
+
+<div class="command">
+<span class="code">terraform init</span>
+<p>Initialize Terraform project and download required providers</p>
+</div>
+
+<div class="command">
+<span class="code">terraform validate</span>
+<p>Validate configuration syntax before deployment</p>
+</div>
+
+<div class="command">
+<span class="code">terraform plan</span>
+<p>Preview infrastructure changes before applying (safe check ✅)</p>
+</div>
+
+<div class="command">
+<span class="code">terraform apply</span>
+<p>Apply configuration and create infrastructure</p>
+</div>
+
+<div class="command">
+<span class="code">terraform destroy</span>
+<p>Destroy all managed infrastructure resources</p>
+</div>
+
+<div class="command">
+<span class="code">terraform fmt</span>
+<p>Format Terraform code for consistency</p>
+</div>
+
+<div class="command">
+<span class="code">terraform state list</span>
+<p>View all resources tracked in Terraform state</p>
+</div>
+
+<div class="command">
+<span class="code">terraform output</span>
+<p>Display output variables from Terraform configuration</p>
+</div>
+
+<div class="command">
+<span class="code">terraform import</span>
+<p>Import existing infrastructure into Terraform state</p>
+</div>
+
+<div class="command">
+<span class="code">terraform refresh</span>
+<p>Sync state file with real infrastructure</p>
+</div>
+
+<div class="command">
+<span class="code">terraform show</span>
+<p>Display current state in readable format</p>
+</div>
+
+<div class="command">
+<span class="code">terraform graph</span>
+<p>Visualize dependency graph of resources</p>
+</div>
+
+<div class="command">
+<span class="code">terraform providers</span>
+<p>List providers used in current configuration</p>
+</div>
+
+<div class="command">
+<span class="code">terraform workspace list</span>
+<p>List available workspaces (environments)</p>
+</div>
+
+<div class="command">
+<span class="code">terraform workspace select dev</span>
+<p>Switch between environments (dev, prod, etc.)</p>
+</div>
+
+</div>
+
+<div class="footer">
+✨ Developed by Krishna Yada
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

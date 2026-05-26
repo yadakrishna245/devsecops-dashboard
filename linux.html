@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Linux Commands</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>🚀 DevSecOps</h2>
+    <a href="index.html">🏠 Home</a>
+    <a href="linux.html">🐧 Linux</a>
+    <a href="docker.html">🐳 Docker</a>
+    <a href="kubernetes.html">☸️ Kubernetes</a>
+    <a href="terraform.html">🌍 Terraform</a>
+    <a href="networking.html">🌐 Networking</a>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+<h1>🐧 Linux Commands</h1>
+
+<div class="card">
+
+<!-- FILES -->
+<div class="command"><span class="code">ls</span><p>List files</p></div>
+<div class="command"><span class="code">ls -la</span><p>List all files</p></div>
+<div class="command"><span class="code">cd /dir</span><p>Change directory</p></div>
+<div class="command"><span class="code">pwd</span><p>Current directory path</p></div>
+<div class="command"><span class="code">mkdir dir</span><p>Create folder</p></div>
+<div class="command"><span class="code">rmdir dir</span><p>Delete empty folder</p></div>
+<div class="command"><span class="code">rm file</span><p>Delete file</p></div>
+<div class="command"><span class="code">rm -rf dir</span><p>Force delete folder</p></div>
+<div class="command"><span class="code">cp file1 file2</span><p>Copy file</p></div>
+<div class="command"><span class="code">mv file new</span><p>Move/rename file</p></div>
+<div class="command"><span class="code">touch file</span><p>Create new file</p></div>
+
+<!-- VIEW -->
+<div class="command"><span class="code">cat file</span><p>View file</p></div>
+<div class="command"><span class="code">less file</span><p>View large file</p></div>
+<div class="command"><span class="code">head file</span><p>First lines</p></div>
+<div class="command"><span class="code">tail file</span><p>Last lines</p></div>
+<div class="command"><span class="code">tail -f log</span><p>Live logs</p></div>
+
+<!-- SEARCH -->
+<div class="command"><span class="code">grep text file</span><p>Search text</p></div>
+<div class="command"><span class="code">find / -name file</span><p>Find file</p></div>
+<div class="command"><span class="code">locate file</span><p>Fast search</p></div>
+
+<!-- PERMISSION -->
+<div class="command"><span class="code">chmod 755 file</span><p>Change permission</p></div>
+<div class="command"><span class="code">chown user file</span><p>Change owner</p></div>
+
+<!-- PROCESS -->
+<div class="command"><span class="code">top</span><p>Monitor CPU</p></div>
+<div class="command"><span class="code">htop</span><p>Advanced monitor</p></div>
+<div class="command"><span class="code">ps -ef</span><p>Processes list</p></div>
+<div class="command"><span class="code">kill PID</span><p>Kill process</p></div>
+<div class="command"><span class="code">kill -9 PID</span><p>Force kill</p></div>
+
+<!-- MEMORY -->
+<div class="command"><span class="code">free -m</span><p>Memory usage</p></div>
+<div class="command"><span class="code">df -h</span><p>Disk usage</p></div>
+<div class="command"><span class="code">du -sh *</span><p>Folder size</p></div>
+
+<!-- NETWORK -->
+<div class="command"><span class="code">ping google.com</span><p>Check network</p></div>
+<div class="command"><span class="code">curl URL</span><p>API request</p></div>
+<div class="command"><span class="code">wget URL</span><p>Download file</p></div>
+
+<!-- SERVICES -->
+<div class="command"><span class="code">systemctl status nginx</span><p>Check service</p></div>
+<div class="command"><span class="code">systemctl start nginx</span><p>Start service</p></div>
+<div class="command"><span class="code">systemctl stop nginx</span><p>Stop service</p></div>
+<div class="command"><span class="code">systemctl restart nginx</span><p>Restart service</p></div>
+<div class="command"><span class="code">systemctl enable nginx</span><p>Auto start</p></div>
+
+<!-- USERS -->
+<div class="command"><span class="code">whoami</span><p>Current user</p></div>
+<div class="command"><span class="code">id</span><p>User details</p></div>
+<div class="command"><span class="code">useradd name</span><p>Add user</p></div>
+<div class="command"><span class="code">passwd user</span><p>Set password</p></div>
+
+<!-- ARCHIVE -->
+<div class="command"><span class="code">tar -cvf file.tar</span><p>Create archive</p></div>
+<div class="command"><span class="code">tar -xvf file.tar</span><p>Extract archive</p></div>
+<div class="command"><span class="code">gzip file</span><p>Compress</p></div>
+<div class="command"><span class="code">gunzip file.gz</span><p>Decompress</p></div>
+
+<!-- UTIL -->
+<div class="command"><span class="code">history</span><p>Command history</p></div>
+<div class="command"><span class="code">clear</span><p>Clear terminal</p></div>
+<div class="command"><span class="code">date</span><p>Show date</p></div>
+<div class="command"><span class="code">uptime</span><p>System uptime</p></div>
+
+<!-- EXTRA -->
+<div class="command"><span class="code">env</span><p>Environment variables</p></div>
+<div class="command"><span class="code">export VAR=value</span><p>Set variable</p></div>
+<div class="command"><span class="code">alias ll='ls -la'</span><p>Create shortcut</p></div>
+<div class="command"><span class="code">crontab -e</span><p>Schedule jobs</p></div>
+
+</div>
+
+<div class="footer">
+✨ Developed by Krishna Yada
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

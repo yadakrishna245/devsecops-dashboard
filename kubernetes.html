@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Kubernetes</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* Page upgrade */
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 15px;
+}
+
+/* Command cards */
+.command {
+    background: linear-gradient(145deg, #111827, #020617);
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #38bdf8;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    transition: 0.3s;
+}
+
+.command:hover {
+    transform: translateY(-4px);
+    background: #1e293b;
+}
+
+.code {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #22d3ee;
+}
+
+.command p {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #cbd5f5;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>🚀 DevSecOps</h2>
+    <a href="index.html">🏠 Home</a>
+    <a href="linux.html">🐧 Linux</a>
+    <a href="docker.html">🐳 Docker</a>
+    <a href="kubernetes.html">☸️ Kubernetes</a>
+    <a href="terraform.html">🌍 Terraform</a>
+    <a href="networking.html">🌐 Networking</a>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+<h1>☸️ Kubernetes Commands</h1>
+
+<div class="card">
+
+<div class="command">
+<span class="code">kubectl get pods</span>
+<p>List running pods — used to verify application status</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl get svc</span>
+<p>View services — helps expose apps internally or externally</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl get nodes</span>
+<p>Show cluster nodes — useful to check cluster health</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl describe pod POD</span>
+<p>Detailed pod info — helps debug crashes or scheduling issues</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl logs POD</span>
+<p>View container logs — critical for troubleshooting apps</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl exec -it POD -- bash</span>
+<p>Access container shell for debugging</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl apply -f file.yaml</span>
+<p>Deploy resources — create/update Kubernetes objects</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl delete -f file.yaml</span>
+<p>Remove deployed resources</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl rollout status deployment/app</span>
+<p>Check deployment progress</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl rollout restart deployment/app</span>
+<p>Restart pods safely without downtime</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl scale deployment app --replicas=3</span>
+<p>Scale application horizontally</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl top pod</span>
+<p>See CPU & memory usage</p>
+</div>
+
+<div class="command">
+<span class="code">kubectl get events</span>
+<p>View cluster events — useful for debugging issues</p>
+</div>
+
+</div>
+
+<div class="footer">
+✨ Developed by Krishna Yada
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

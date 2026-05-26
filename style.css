@@ -1,0 +1,101 @@
+/* Base */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+}
+
+/* Layout */
+.container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+}
+
+.sidebar h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+/* Sidebar links */
+.sidebar a {
+    display: block;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    margin: 8px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(56,189,248,0.2);
+    transform: translateX(5px);
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 25px;
+}
+
+/* Titles */
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Cards container */
+.card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 15px;
+}
+
+/* Command cards */
+.command {
+    background: linear-gradient(145deg, #111827, #020617);
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #38bdf8;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    transition: 0.3s ease;
+}
+
+.command:hover {
+    transform: translateY(-6px) scale(1.02);
+    background: #1e293b;
+}
+
+/* Code block */
+.code {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #22d3ee;
+    font-family: monospace;
+}
+
+/* Description */
+.command p {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #cbd5f5;
+}
+
+/* Footer */
+.footer {
+    margin-top: 30px;
+    text-align: center;
+    opacity: 0.6;
+    font-size: 13px;
+}

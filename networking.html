@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Networking</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* Title */
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Grid layout */
+.card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 15px;
+}
+
+/* Command Card */
+.command {
+    background: linear-gradient(145deg, #111827, #020617);
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #38bdf8;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    transition: 0.3s;
+}
+
+.command:hover {
+    transform: translateY(-5px);
+    background: #1e293b;
+}
+
+/* Code text */
+.code {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #22d3ee;
+}
+
+/* Description */
+.command p {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #cbd5f5;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>🚀 DevSecOps</h2>
+    <a href="index.html">🏠 Home</a>
+    <a href="linux.html">🐧 Linux</a>
+    <a href="docker.html">🐳 Docker</a>
+    <a href="kubernetes.html">☸️ Kubernetes</a>
+    <a href="terraform.html">🌍 Terraform</a>
+    <a href="networking.html">🌐 Networking</a>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+<h1>🌐 Networking Commands</h1>
+
+<div class="card">
+
+<div class="command">
+<span class="code">ping google.com</span>
+<p>Check connectivity to a remote host (basic network testing)</p>
+</div>
+
+<div class="command">
+<span class="code">ifconfig</span>
+<p>Display IP addresses and network interfaces (legacy command)</p>
+</div>
+
+<div class="command">
+<span class="code">ip a</span>
+<p>Show all network interfaces and IP details (modern replacement for ifconfig)</p>
+</div>
+
+<div class="command">
+<span class="code">netstat -tulnp</span>
+<p>Shows open ports and listening services (important for debugging servers)</p>
+</div>
+
+<div class="command">
+<span class="code">ss -tulwn</span>
+<p>Advanced tool to view socket and port information</p>
+</div>
+
+<div class="command">
+<span class="code">curl http://example.com</span>
+<p>Send HTTP requests (used to test APIs and endpoints)</p>
+</div>
+
+<div class="command">
+<span class="code">wget URL</span>
+<p>Download files from internet (automation scripts)</p>
+</div>
+
+<div class="command">
+<span class="code">traceroute google.com</span>
+<p>Trace path packets take to reach destination</p>
+</div>
+
+<div class="command">
+<span class="code">nslookup domain</span>
+<p>Check DNS resolution (domain → IP)</p>
+</div>
+
+<div class="command">
+<span class="code">dig domain</span>
+<p>Advanced DNS lookup tool with detailed output</p>
+</div>
+
+<div class="command">
+<span class="code">tcpdump</span>
+<p>Capture and analyze network packets (used in deep debugging)</p>
+</div>
+
+<div class="command">
+<span class="code">iptables -L</span>
+<p>List firewall rules (important for security)</p>
+</div>
+
+<div class="command">
+<span class="code">hostname -I</span>
+<p>Displays system IP address</p>
+</div>
+
+<div class="command">
+<span class="code">route -n</span>
+<p>Shows routing table (network traffic paths)</p>
+</div>
+
+<div class="command">
+<span class="code">arp -a</span>
+<p>View ARP table (IP to MAC mapping)</p>
+</div>
+
+</div>
+
+<div class="footer">
+✨ Developed by Krishna Yada
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

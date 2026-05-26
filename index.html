@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>DevSecOps Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* Hero card (main intro) */
+.hero {
+    background: linear-gradient(145deg, #111827, #020617);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+/* Title styling */
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+/* Subtitle */
+.hero p {
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+/* Feature cards */
+.features {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.feature {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    background: #1e293b;
+    transform: translateY(-5px);
+}
+
+.feature h3 {
+    margin-bottom: 10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>🚀 DevSecOps</h2>
+    <a href="index.html">🏠 Home</a>
+    <a href="linux.html">🐧 Linux</a>
+    <a href="docker.html">🐳 Docker</a>
+    <a href="kubernetes.html">☸️ Kubernetes</a>
+    <a href="terraform.html">🌍 Terraform</a>
+    <a href="networking.html">🌐 Networking</a>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+<!-- Hero Section -->
+<div class="hero">
+    <h1>Krishna Yada DevSecOps Dashboard 👨‍💻</h1>
+    <p>
+        A professional DevSecOps learning platform covering Linux, Docker,
+        Kubernetes, Terraform, Networking, and Cloud tools.
+    </p>
+</div>
+
+<!-- Feature Section -->
+<div class="features">
+
+<div class="feature">
+    <h3>🐧 Linux</h3>
+    <p>System administration & core commands</p>
+</div>
+
+<div class="feature">
+    <h3>🐳 Docker</h3>
+    <p>Containerization & image management</p>
+</div>
+
+<div class="feature">
+    <h3>☸️ Kubernetes</h3>
+    <p>Container orchestration & scaling</p>
+</div>
+
+<div class="feature">
+    <h3>🌍 Terraform</h3>
+    <p>Infrastructure as Code automation</p>
+</div>
+
+<div class="feature">
+    <h3>🌐 Networking</h3>
+    <p>Debugging & connectivity tools</p>
+</div>
+
+</div>
+
+<!-- Footer -->
+<div class="footer">
+✨ Developed by Krishna Yada
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
